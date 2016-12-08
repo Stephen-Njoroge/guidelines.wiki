@@ -1,0 +1,17 @@
+While not all open source projects have project managers, we've found that performing at the duties of a PM dramatically increases your chances of success. At Andela, those responsibilities are performed initially by the team lead, and later spread among the other team members.
+- Definition
+    - [[Creating a project|]]
+    - [[Attracting a team|]]
+    - [[Proposing a project|https://github.com/LetsOpen/project-proposals]]
+- Planning
+    - [[Setting expectations|]]
+    - [[Setting and aligning goals|]]
+- Organizing
+    - [[Workflows|]]
+    - [[Tools|]]
+    - [[Logistics|]]
+- Driving Engagement
+    - [[Sharing team ownership|]]
+    - [[Motivating team members|]]
+- Community Management
+    - [[Promoting your project|]]
